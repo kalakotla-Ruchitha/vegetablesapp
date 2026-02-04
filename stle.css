@@ -1,0 +1,270 @@
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+}
+.logo-img {
+    width: 40px;
+    height: auto;
+}
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+}
+.picked {
+    font-size: 22px;
+    font-weight: bold;
+    color: black;
+}
+.fresh {
+    font-size: 18px;
+    font-weight: bold;
+    color: orange;
+}
+.container-fluid{
+    background-color: greenyellow;
+    display: flex;
+    justify-content: space-between;
+    gap:30px;
+}
+#carouselExample {
+    width: 90%;
+    margin: auto;
+    margin-top: 20px;
+}
+.carousel slide {
+    width: 60%;
+    margin-left: 20%;
+}
+.navbarSupportedContent{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 30px;
+}
+.carousel-img{
+    width:300px;
+    height:300px;
+
+}
+#carousel{
+    margin-top: 30px;
+}
+.section{
+    margin-top: 30px;
+    text-align: center;
+
+}
+.image {
+    width: 600px;
+    max-width: 90%;
+    margin-top: 20px;
+}
+.section1{
+    margin-top: 160px;
+    text-align: center;
+}
+.section p{
+    text-align: center;
+}
+.center-img{
+    display: block;
+    margin: auto;
+}
+button{
+    width:150px;
+    height:50px;
+    border-radius:30px;
+    margin-top:20px;
+    outline:transparent;
+    background-color: greenyellow;
+}
+body {
+    overflow-x: hidden;
+}
+button:hover{
+    transform: scale(1,1);
+    background-color: rgb(254, 213, 158);
+    color:white;
+} 
+.box {
+    width: 90%;
+    margin: 50px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+.box1,
+.box2,
+.box3 {
+    border: 2px dotted black;
+    padding: 15px;
+    background: #fff;
+    text-align: center;
+    height: 360px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.center-img {
+    width: 120px;
+    margin: 0 auto;
+}
+
+.box h4 {
+    font-size: 20px;
+}
+
+.box h5 {
+    font-size: 15px;
+}
+
+.box p {
+    font-size: 14px;
+}
+.box .btn {
+    width: 120px;
+    height: 40px;
+    border-radius: 20px;
+    border: none;
+    background-color: rgb(221, 165, 60);
+    color: white;
+    margin: 10px auto 0;
+    transition: 0.3s;
+    cursor: pointer;
+}
+.box .btn:hover {
+    background-color: greenyellow;
+    color: black;
+}
+@media (max-width:768px) {
+    .box {
+        grid-template-columns: 1fr;
+    }
+
+    .box1,
+    .box2,
+    .box3 {
+        height: auto;
+    }
+}
+.shop{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.btn{
+    background-color:rgb(248, 217, 81) ;
+    margin-left: 150px;
+    text-align: center;
+    margin: 20px auto;
+    display:block;
+    
+    
+}
+.btn :hover{
+    background-color: greenyellow;
+    border-radius: 30px;
+
+}
+.contact{
+    width:300px;
+    height: 50px;
+}
+body {
+    background-color: white(0, 0, 0);
+}
+
+h1 {
+    font-family: cursive;
+    margin-top: 0px;
+}
+.location iframe {
+    margin-left:10px;
+    margin-top: 40px;
+    width: 100%;
+}
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-left: 10px;
+    margin-bottom: 25px;
+}
+.contact-icon {
+    font-size: 24px;
+    color: #f44336;
+    margin-top: 4px;
+}
+.contact-item div {
+    display: flex;
+    flex-direction: column;
+}
+.contact-item h5 {
+    font-size: 18px;
+    margin: 0;
+    color: #444;
+}
+.contact-item p {
+    margin: 2px 0 0;
+    font-size: 14px;
+    color: #777;
+}
+.contact-col div p {
+    padding: 10px;
+}
+
+.contact-col div h5 {
+    font-size: 20px;
+    margin-bottom: 5px;
+    color: #555;
+    font-weight: 400;
+}
+.contact-col input,
+.contact-col textarea {
+    margin-left:10px ;
+    width: 90%;
+    padding: 15px;
+    outline: none;
+    border-radius: 1px solid #ccc;
+}
+.carousel-img {
+    height: 420px;
+    object-fit: cover;
+}
+
+/* MOBILE VIEW */
+@media (max-width: 768px) {
+    .carousel-img {
+        height: 220px;
+    }
+}
+@media (max-width: 768px) {
+
+    .container-fluid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .navbarSupportedContent {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .btn {
+        margin: 20px auto;
+        display: block;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    button {
+        width: 110px;
+        height: 38px;
+    }
+}
+
